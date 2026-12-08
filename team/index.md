@@ -5,6 +5,8 @@ nav:
   tooltip: Information about myself
 ---
 
+<meta http-equiv="refresh" content="0; url=/members/rosenbergerkm">
+
 # {% include icon.html icon="fa-solid fa-users" %}About me
 
 
