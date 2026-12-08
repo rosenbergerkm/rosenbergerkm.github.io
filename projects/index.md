@@ -9,7 +9,7 @@ nav:
 
 Here you’ll find Instructional Design Samples and projects using both established and emerging  instructional technologies. Please use the tags below to filter by type.
 
-{% include tags.html tags= "AI-related Instructional Design, Authoring Tool Samples, Storyboards & Course Outlines" %}
+{% include tags.html tags= "AI-related Instructional Design, Authoring Tool Samples, Storyboards and Course Outlines" %}
 
 {% include search-info.html %}
 
