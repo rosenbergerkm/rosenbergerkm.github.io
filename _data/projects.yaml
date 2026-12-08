@@ -14,7 +14,7 @@
   subtitle: PDF
   image: images/courseexample.png
   link: https://github.com/rosenbergerkm/eLearning-Portfolio/blob/main/Course%20Outline%20Example%20-%20Fundamentals%20of%20Music%20Production.pdf
-  description: A PDF outline of a Canvas course.
+  description: Course outline for a standard course in Canvas
   repo: rosenbergerkm.github.io
   tags:
     - Storyboards and Course Outlines
@@ -25,7 +25,7 @@
   subtitle: Articulate Rise.
   image: images/onlinestudent.png
   link: https://rosenbergerkm.github.io/projects/online-student-workshop/index.html
-  description: A workshop on how to use Canvas.
+  description: Articulate Rise sample highlighting Rise skills
   repo: rosenbergerkm.github.io
   tags:
     - Authoring Tool Samples
@@ -35,7 +35,7 @@
   subtitle: PDF
   image: images/goals.png
   link: https://github.com/rosenbergerkm/eLearning-Portfolio/blob/main/Goal%20Analysis%20_%20Objective%20Outlines.pdf
-  description: Creating and analyzing course objectives.
+  description: Goal analysis for a sample course
   repo: rosenbergerkm.github.io
   tags:
     - Storyboards and Course Outlines
@@ -56,7 +56,7 @@
   subtitle: Flier/Interactive Sample
   image: images/elementsthumbnail.png
   link: https://codepen.io/editor/rosenbergerkm/pen/01a183f6-0076-740a-b3fa-731fa3d18931?panel=false&show=preview
-  description: Interactive Sample
+  description: Interactive flip-card infograph teaching safe online habits
   repo: rosenbergerkm.github.io
   tags:
     - AI-related Instructional Design
