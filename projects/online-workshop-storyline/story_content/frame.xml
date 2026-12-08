@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns00001100101" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4FBDF4">
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxabnsnfns00001100101" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4FBDF4">
   <layouts>
-    <layout name="npnxnanbsnfns00001100101" font="Lato" controllayout="npnxnanbsnfns00001100101" colorscheme="pxabnsnfns00001100101" string_table="pxabnsnfns00001100101" />
-    <layout name="pxabnsnfns00001100101" font="Lato" controllayout="pxabnsnfns00001100101" colorscheme="pxabnsnfns00001100101" string_table="pxabnsnfns00001100101" />
-    <layout name="npxnabnsnfns00001100101" font="Lato" controllayout="npxnabnsnfns00001100101" colorscheme="pxabnsnfns00001100101" string_table="pxabnsnfns00001100101" />
-    <layout name="npnxnanbnsnfns00001100101" font="Lato" controllayout="npnxnanbnsnfns00001100101" colorscheme="pxabnsnfns00001100101" string_table="pxabnsnfns00001100101" />
-    <layout name="pxabnsnfns00001100100" font="Lato" controllayout="pxabnsnfns00001100100" colorscheme="pxabnsnfns00001100101" string_table="pxabnsnfns00001100101" />
-    <layout name="pnxabnsnfns00001100101" font="Lato" controllayout="pnxabnsnfns00001100101" colorscheme="pxabnsnfns00001100101" string_table="pxabnsnfns00001100101" />
+    <layout name="npnxnanbsnfns00001100101" font="Lato" controllayout="npnxnanbsnfns00001100101" colorscheme="npnxabnsnfns00001100101" string_table="npnxabnsnfns00001100101" />
+    <layout name="pxabnsnfns00001100101" font="Lato" controllayout="pxabnsnfns00001100101" colorscheme="npnxabnsnfns00001100101" string_table="npnxabnsnfns00001100101" />
+    <layout name="npxnabnsnfns00001100101" font="Lato" controllayout="npxnabnsnfns00001100101" colorscheme="npnxabnsnfns00001100101" string_table="npnxabnsnfns00001100101" />
+    <layout name="npnxnanbnsnfns00001100101" font="Lato" controllayout="npnxnanbnsnfns00001100101" colorscheme="npnxabnsnfns00001100101" string_table="npnxabnsnfns00001100101" />
+    <layout name="pxabnsnfns00001100100" font="Lato" controllayout="pxabnsnfns00001100100" colorscheme="npnxabnsnfns00001100101" string_table="npnxabnsnfns00001100101" />
+    <layout name="npnxabnsnfns00001100101" font="Lato" controllayout="npnxabnsnfns00001100101" colorscheme="npnxabnsnfns00001100101" string_table="npnxabnsnfns00001100101" />
   </layouts>
   <control_options>
     <optiongroups>
@@ -36,7 +36,7 @@
           </optionlist>
           <option name="time_enabled" value="false">
             <options>
-              <option name="time_format" value="" />
+              <option name="time_format" value="none" />
             </options>
           </option>
           <option name="video_enabled" value="false">
@@ -73,6 +73,7 @@
           <option name="closed_captions" value="true" />
           <option name="settings" value="true" />
           <option name="fullScreenToggle" value="false" />
+          <option name="playbackSpeedControl" value="false" />
         </options>
       </optiongroup>
       <optiongroup name="bottombaroptions">
@@ -225,13 +226,13 @@
       </control>
       <control name="close_btn" enabled="false" />
     </control_layout>
-    <control_layout name="pnxabnsnfns00001100101">
+    <control_layout name="npnxabnsnfns00001100101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
       <control name="pauseplay" enabled="false" />
       <control name="logo" enabled="false" />
-      <control name="previous" enabled="true" />
+      <control name="previous" enabled="false" />
       <control name="next" enabled="false" />
       <control name="swipeleft" enabled="true" />
       <control name="swiperight" enabled="true" />
@@ -252,7 +253,7 @@
     </control_layout>
   </control_layouts>
   <colorschemes>
-    <colorscheme name="pxabnsnfns00001100101">
+    <colorscheme name="npnxabnsnfns00001100101">
       <color_group name="accessibility">
         <group_colors>
           <color name="focus_rect">
@@ -1429,9 +1430,12 @@
     </colorscheme>
   </colorschemes>
   <string_tables>
-    <string_table name="pxabnsnfns00001100101">
+    <string_table name="npnxabnsnfns00001100101">
       <string id="acc_active">active</string>
+      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
+      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
       <string id="acc_closed_captions">Closed captions.</string>
+      <string id="acc_correct_choice">%answer% (correct choice)</string>
       <string id="acc_definition">definition</string>
       <string id="acc_enter_fullscreen">Enter full-screen mode</string>
       <string id="acc_exit_fullscreen">Exit full-screen mode</string>
@@ -1445,14 +1449,34 @@
       <string id="acc_modern_video_play">play video</string>
       <string id="acc_modern_video_playback_speed">playback speed</string>
       <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_transcript">Transcripts</string>
       <string id="acc_modern_video_volume">video volume</string>
+      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
       <string id="acc_next">next</string>
+      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
+      <string id="acc_ordinal_eighth">eighth</string>
+      <string id="acc_ordinal_fifth">fifth</string>
+      <string id="acc_ordinal_first">first</string>
+      <string id="acc_ordinal_fourth">fourth</string>
+      <string id="acc_ordinal_ninth">ninth</string>
+      <string id="acc_ordinal_second">second</string>
+      <string id="acc_ordinal_seventh">seventh</string>
+      <string id="acc_ordinal_sixth">sixth</string>
+      <string id="acc_ordinal_tenth">tenth</string>
+      <string id="acc_ordinal_third">third</string>
       <string id="acc_pause">pause</string>
       <string id="acc_play">play</string>
+      <string id="acc_playback_speed">Playback speed</string>
+      <string id="acc_played">%time% played</string>
       <string id="acc_previous">previous</string>
+      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
       <string id="acc_replay">replay</string>
       <string id="acc_resources">resources</string>
       <string id="acc_search_input">search</string>
+      <string id="acc_search_result_status">%count% result found for %term%</string>
+      <string id="acc_search_results_status">%count% results found for %term%</string>
+      <string id="acc_select_an_option">Select an option</string>
+      <string id="acc_settings">Settings</string>
       <string id="acc_skipnavigation">Back to top</string>
       <string id="acc_slide_progress">slide progress</string>
       <string id="acc_submit">submit</string>
@@ -1460,12 +1484,20 @@
       <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
       <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
       <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
+      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
+      <string id="acc_video_transcript_list">Transcript</string>
       <string id="acc_visited">visited</string>
       <string id="acc_volume">volume</string>
+      <string id="acc_window_close">Close</string>
+      <string id="acc_window_move">Move window</string>
+      <string id="acc_window_options">Options</string>
+      <string id="acc_window_resize">Resize window</string>
       <string id="accessible_text">Accessible text</string>
       <string id="acctext_shortcut">Toggle accessible text</string>
       <string id="action">Action</string>
       <string id="alt_key">Alt</string>
+      <string id="background_audio">Background audio</string>
+      <string id="background_audio_shortcut">Toggle background audio</string>
       <string id="bio">Bio</string>
       <string id="check_include">Check to include</string>
       <string id="clear">Clear and return to menu</string>
@@ -1473,6 +1505,7 @@
       <string id="closed_captions">Captions</string>
       <string id="closed_captions_tip">Toggle captions</string>
       <string id="closedcaptions_shortcut">Toggle closed captions</string>
+      <string id="comma_key">Comma</string>
       <string id="continueresponsive">Continue</string>
       <string id="ctrl_key">Ctrl</string>
       <string id="definition">Definition</string>
@@ -1502,8 +1535,12 @@
       <string id="next_shortcut">Next slide</string>
       <string id="next_slide_tip">Next slide</string>
       <string id="outline">Menu</string>
+      <string id="outline_container">Menu</string>
       <string id="pause_tip">Pause</string>
+      <string id="period_key">Period</string>
       <string id="play_tip">Play</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="playback_speed_title">Playback Speed</string>
       <string id="playpause_shortcut">Play / pause</string>
       <string id="prev">PREV</string>
       <string id="previous_shortcut">Previous slide</string>
@@ -1515,6 +1552,7 @@
       <string id="progress_second">second</string>
       <string id="progress_seconds">seconds</string>
       <string id="question_list">Question List</string>
+      <string id="question_mark_key">Question mark</string>
       <string id="replay_shortcut">Replay slide</string>
       <string id="replay_tip">Replay</string>
       <string id="resources">Resources</string>
@@ -1532,6 +1570,9 @@
       <string id="sidebar_toggle">Sidebar Toggle</string>
       <string id="slide_text_chk">Slide Text</string>
       <string id="spacebar_key">Space</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
       <string id="submit">SUBMIT</string>
       <string id="submit_shortcut">Submit slide</string>
       <string id="submit_tip">Submit</string>
@@ -1571,56 +1612,16 @@
       <string id="three_image_visited">visited</string>
       <string id="togglezoom">Toggle zoom to fit</string>
       <string id="transcript">Notes</string>
-      <string id="transcript_chk">Notes</string>
-      <string id="unmute_tip">Unmute</string>
-      <string id="zoom_to_fit">Zoom to fit</string>
-      <string id="background_audio">Background audio</string>
-      <string id="comma_key">Comma</string>
-      <string id="playback_speed_title">Playback Speed</string>
-      <string id="playback_speed_normal">Normal</string>
-      <string id="continue">Continue</string>
-      <string id="background_audio_shortcut">Toggle background audio</string>
-      <string id="period_key">Period</string>
-      <string id="question_mark_key">Question mark</string>
-      <string id="acc_select_an_option">Select an option</string>
-      <string id="acc_ordinal_eighth">eighth</string>
-      <string id="acc_ordinal_fifth">fifth</string>
-      <string id="acc_ordinal_first">first</string>
-      <string id="acc_ordinal_fourth">fourth</string>
-      <string id="outline_container">Menu</string>
-      <string id="acc_ordinal_ninth">ninth</string>
-      <string id="acc_correct_choice">%answer% (correct choice)</string>
-      <string id="acc_search_result_status">%count% result found for %term%</string>
-      <string id="acc_search_results_status">%count% results found for %term%</string>
-      <string id="acc_ordinal_second">second</string>
-      <string id="acc_played">%time% played</string>
-      <string id="acc_ordinal_seventh">seventh</string>
-      <string id="acc_ordinal_sixth">sixth</string>
-      <string id="acc_ordinal_tenth">tenth</string>
-      <string id="acc_ordinal_third">third</string>
-      <string id="streaming_video_local_playback_learn_more">Learn More</string>
-      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
-      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
-      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
-      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
-      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
-      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
-      <string id="acc_playback_speed">Playback speed</string>
-      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
-      <string id="acc_settings">Settings</string>
-      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
       <string id="transcript_auto_scroll">Autoscroll</string>
-      <string id="acc_window_close">Close</string>
-      <string id="acc_video_transcript_list">Transcript</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript_show_timestamp">Show timestamps</string>
+      <string id="unmute_tip">Unmute</string>
       <string id="video_transcript_mobile_label">Transcript</string>
-      <string id="acc_window_move">Move window</string>
-      <string id="acc_modern_video_transcript">Transcripts</string>
-      <string id="acc_window_resize">Resize window</string>
       <string id="video_transcript_resume_autoscroll">Resume autoscroll</string>
       <string id="video_transcript_select_track">Select track</string>
-      <string id="transcript_show_timestamp">Show timestamps</string>
       <string id="video_transcript_title">Transcript</string>
-      <string id="acc_window_options">Options</string>
+      <string id="zoom_to_fit">Zoom to fit</string>
+      <string id="continue">Continue</string>
       <string id="invalid_prompt_button">OK</string>
       <string id="invalid_prompt_message">You must complete the question before submitting.</string>
       <string id="invalid_prompt_title">Invalid Answer</string>
@@ -1660,31 +1661,38 @@
             <slidelink slideid="_player.5yg5697eKbI.5vg3pJ1LSmW" displaytext="Workshop Objectives" expand="false" type="slide" translationId="6knRuGN34sj" />
             <slidelink slideid="_player.5yg5697eKbI.6Pv8abje7O1" displaytext="The Skills You Need to Succeed" expand="false" type="slide" translationId="5wwOzQZcu2W" />
             <slidelink slideid="_player.5yg5697eKbI.6YxfmQzAxKU" displaytext="Time Management" expand="false" type="slide" translationId="5uOi4zrYCPX" />
-            <slidelink slideid="_player.5yg5697eKbI.5bN0BtBElRe" displaytext="Technology Requirements" expand="false" type="slide" translationId="6NzUjS0FzqK" />
             <slidelink slideid="_player.5yg5697eKbI.6nSnNemJLn2" displaytext="Organization" expand="false" type="slide" translationId="6KgLgLfWwVJ" />
+            <slidelink slideid="_player.5yg5697eKbI.6A6cLMYnptA" displaytext="Technology Requirements" expand="false" type="slide" translationId="6JO8QbmtcO8" />
             <slidelink slideid="_player.5yg5697eKbI.5yWbjvlnPQ1" displaytext="Onward" expand="false" type="slide" translationId="6cU9gS5ugjB" />
           </links>
         </slidelink>
-        <slidelink slideid="_player.6a12pEmng3M" displaytext="Module 2" expand="true" type="slide" translationId="6YaEa3gXt1M">
+        <slidelink slideid="_player.6a12pEmng3M" displaytext="Module 2: Navigation" expand="true" type="slide" translationId="6YaEa3gXt1M">
           <links>
-            <slidelink slideid="_player.6a12pEmng3M.68N3ZiD522X" displaytext="Overview: Navigating in Canvas" expand="false" type="slide" translationId="5p5G63aTSD9" />
+            <slidelink slideid="_player.6a12pEmng3M.68N3ZiD522X" displaytext="Overview: Navigating in Canvas" expand="false" type="slide" translationId="6rZdiHSFwMD" />
             <slidelink slideid="_player.6a12pEmng3M.5mTNQFc1zlz" displaytext="The First Time You Login" expand="false" type="slide" translationId="6rpim2XndRK" />
             <slidelink slideid="_player.6a12pEmng3M.5nDhhsegO4o" displaytext="Introducing Canvas: The Course Home Page and Course Menu [Video]" expand="false" type="slide" translationId="68dMeiMhM3z" />
             <slidelink slideid="_player.6a12pEmng3M.5bwVXJQy2lW" displaytext="Announcements" expand="false" type="slide" translationId="6Q9Tdils07D" />
             <slidelink slideid="_player.6a12pEmng3M.69sRDI8GIpZ" displaytext="The Canvas Calendar [Video]" expand="false" type="slide" translationId="5uJD2zr5BvC" />
             <slidelink slideid="_player.6a12pEmng3M.5qVJ0926zYV" displaytext="The Course Dashboard" expand="false" type="slide" translationId="5Z9Y4Sl8NUv" />
+            <slidelink slideid="_player.6a12pEmng3M.6CTjbqMPM0S" displaytext="Knowledge Check (2 Questions)" expand="false" type="slide" translationId="6WeEB8fh9yH" />
+            <slidelink slideid="_player.6a12pEmng3M.6X3ym5abfIR" displaytext="Knowledge Check M2.1" expand="false" type="slide" translationId="67x2MwW36OB" />
+            <slidelink slideid="_player.6a12pEmng3M.6qQAoMuiTir" displaytext="Knowledge Check M2.2" expand="false" type="slide" translationId="6cAKRN5sEfE" />
           </links>
         </slidelink>
-        <slidelink slideid="_player.6T5vpVzaHp5" displaytext="Module 3" expand="true" type="slide" translationId="6EsgiFPgxcO">
+        <slidelink slideid="_player.6T5vpVzaHp5" displaytext="Module 3: Assignments" expand="true" type="slide" translationId="6EsgiFPgxcO">
           <links>
             <slidelink slideid="_player.6T5vpVzaHp5.6lEo6xEZw7b" displaytext="Overview: Assignments, Quizzes, and Tests" expand="false" type="slide" translationId="6eqPrfOFKGc" />
             <slidelink slideid="_player.6T5vpVzaHp5.6TprIxQyNtd" displaytext="Downloading, Completing, and Uploading Assignments [Video]" expand="false" type="slide" translationId="69oxEsWWn2U" />
             <slidelink slideid="_player.6T5vpVzaHp5.6WxGJ3Om5PP" displaytext="What the Assignment Submission Page Looks like [EXAMPLE]" expand="false" type="slide" translationId="604HrsAEhGh" />
             <slidelink slideid="_player.6T5vpVzaHp5.5fkmQUA8jGS" displaytext="Quizzesa and Tests [Video]" expand="false" type="slide" translationId="6IPcnUDTfbK" />
             <slidelink slideid="_player.6T5vpVzaHp5.6m4HIgnCOMO" displaytext="Tips about Graded Work in Online Courses" expand="false" type="slide" translationId="6nkvCPMEgBx" />
+            <slidelink slideid="_player.6T5vpVzaHp5.5oROFwY8xm3" displaytext="Knowledge Check (3 Questions)" expand="false" type="slide" translationId="6jMmNkzrliq" />
+            <slidelink slideid="_player.6T5vpVzaHp5.6oItwzxiJPD" displaytext="Knowledge Check M3.1" expand="false" type="slide" translationId="5l14h2xYoZn" />
+            <slidelink slideid="_player.6T5vpVzaHp5.6E3R1FRc7M1" displaytext="Knowledge Check M3.2" expand="false" type="slide" translationId="6c20jzX43ug" />
+            <slidelink slideid="_player.6T5vpVzaHp5.6UjyQFUED8Q" displaytext="Knowledge Check M3.3" expand="false" type="slide" translationId="5s5av9mXwxV" />
           </links>
         </slidelink>
-        <slidelink slideid="_player.6djTPCGz3kk" displaytext="Module 4" expand="true" type="slide" translationId="6Ev3E1u7d6N">
+        <slidelink slideid="_player.6djTPCGz3kk" displaytext="Module 4: Communication" expand="true" type="slide" translationId="6Ev3E1u7d6N">
           <links>
             <slidelink slideid="_player.6djTPCGz3kk.6ZPYALg5NPx" displaytext="Overview: Communicating in an Online Course" expand="false" type="slide" translationId="664aTmbgFKd" />
             <slidelink slideid="_player.6djTPCGz3kk.5YoGBQGzDux" displaytext="Canvas Inbox" expand="false" type="slide" translationId="5sDpxenoudd" />
@@ -1692,18 +1700,22 @@
             <slidelink slideid="_player.6djTPCGz3kk.5zRK3LaTuGZ" displaytext="How to Post to a Discussion Board" expand="false" type="slide" translationId="6ObxvVN69va" />
             <slidelink slideid="_player.6djTPCGz3kk.6kT0Co36f9W" displaytext="Netiquette" expand="false" type="slide" translationId="6MLhehlhSgb" />
             <slidelink slideid="_player.6djTPCGz3kk.6iyY4vLjVVT" displaytext="How to Use the Rich Content Editor" expand="false" type="slide" translationId="5WmTuUqZPpC" />
+            <slidelink slideid="_player.6djTPCGz3kk.6BGWYxfjvUU" displaytext="KC M4.1" expand="false" type="slide" translationId="67gyy7pSlee" />
+            <slidelink slideid="_player.6djTPCGz3kk.5hz53iDdWHg" displaytext="KC M4.2" expand="false" type="slide" translationId="6UVBNP2DPc1" />
+            <slidelink slideid="_player.6djTPCGz3kk.5uvRCIYWKRW" displaytext="KC M4.3" expand="false" type="slide" translationId="5yDXsZhuJ2Y" />
           </links>
         </slidelink>
-        <slidelink slideid="_player.6hwUpiDMCtl" displaytext="Module 5" expand="true" type="slide" translationId="6nT28NDyMTa">
+        <slidelink slideid="_player.6hwUpiDMCtl" displaytext="Module 5: Grades &amp;amp; Feedback" expand="true" type="slide" translationId="6nT28NDyMTa">
           <links>
             <slidelink slideid="_player.6hwUpiDMCtl.5qhoy713ro6" displaytext="Overview: My Grades and Getting Feedback" expand="false" type="slide" translationId="6a8zmvJZekp" />
             <slidelink slideid="_player.6hwUpiDMCtl.6MyMfHCwQ8c" displaytext="What Grades Looks Like In Canvas" expand="false" type="slide" translationId="6f90bratTYx" />
             <slidelink slideid="_player.6hwUpiDMCtl.5nfBpzhf6iX" displaytext="Grades [Video]" expand="false" type="slide" translationId="6hq3oqAseJi" />
             <slidelink slideid="_player.6hwUpiDMCtl.6YHYpTwMtZH" displaytext="Instructor Feedback and Details" expand="false" type="slide" translationId="6H7YWvvn8KI" />
             <slidelink slideid="_player.6hwUpiDMCtl.5hlWXeQo6hb" displaytext="Calculating Your Grade" expand="false" type="slide" translationId="5tAS9L1pDv2" />
+            <slidelink slideid="_player.6hwUpiDMCtl.6TtzYb6Qqw0" displaytext="You can input a ‘what-if’ grade into your Grades in Canvas." expand="false" type="slide" translationId="5aYyjzWdrO4" />
           </links>
         </slidelink>
-        <slidelink slideid="_player.6EKmCn9yofz" displaytext="Module 6" expand="true" type="slide" translationId="5nY3Sl8L1IY">
+        <slidelink slideid="_player.6EKmCn9yofz" displaytext="Module 6: Finding Help &amp;amp; Technical Support" expand="true" type="slide" translationId="5nY3Sl8L1IY">
           <links>
             <slidelink slideid="_player.6EKmCn9yofz.6HQfxNnA6dj" displaytext="Overview: Finding Help and Technical Support" expand="false" type="slide" translationId="6HXGnfqV0NY" />
             <slidelink slideid="_player.6EKmCn9yofz.6NWTzzGqdDj" displaytext="Extra Help for Using Canvas" expand="false" type="slide" translationId="6WexB4LMJFM" />
@@ -1711,6 +1723,7 @@
             <slidelink slideid="_player.6EKmCn9yofz.5c1HrQLYXda" displaytext="Contacting Technical Support" expand="false" type="slide" translationId="6RxFDLjkDJH" />
             <slidelink slideid="_player.6EKmCn9yofz.5tsN2SUBUWs" displaytext="How to Create a Support Ticket" expand="false" type="slide" translationId="6bXBN0xizu3" />
             <slidelink slideid="_player.6EKmCn9yofz.5vbEWLlZWqG" displaytext="Accessibility" expand="false" type="slide" translationId="5wwfiUaaWXB" />
+            <slidelink slideid="_player.6EKmCn9yofz.640AYm74myi" displaytext="Please identify which of the following links in the Help menu allow you to contact support for Canvas." expand="false" type="slide" translationId="5hzoBwcXq2G" />
           </links>
         </slidelink>
         <slidelink slideid="_player.6ZvvgTdQM6X" displaytext="Completion Slide" expand="true" type="slide" translationId="6oAj5kHUmfC">
