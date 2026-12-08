@@ -1,7 +1,7 @@
    
 - title: Climate Change - Unit Plan
   subtitle: Document
-  group: featured
+  
   image: images/UPdoc.png
   link: https://github.com/rosenbergerkm/eLearning-Portfolio/blob/main/Weather%20and%20Climate%20Unit%20Plan.pdf
   description: Module Design and Course Mapping
@@ -43,6 +43,7 @@
 
 
 - title: Canvas Course Template
+  group: featured
   subtitle: Case Study
   image: images/TPACKMLC.png
   link: https://rosenbergerkm.github.io/canvas-template-case-study/
