@@ -6,10 +6,10 @@ nav:
 ---
 
 <meta http-equiv="refresh" content="0; url=/members/rosenbergerkm">
-{% comment %}
+
 # {% include icon.html icon="fa-solid fa-users" %}About me
 
-
+{% comment %}
 {% include list.html data="members" component="portrait" filters="role: pi" %}
 {% include list.html data="members" component="portrait" filters="role: ^(?!pi$)" %}
 
