@@ -10,7 +10,7 @@ title: Canvas Course Template
 {% endcapture %}
 {% include float.html content=content %}
 
-Instructors, often subject-matter experts without prior experience building courses in a learning management system, need a starting point that shows them how to structure content using Canvas Modules. At the same time, students need consistent access to support resources (help documentation, links to student services) regardless of which instructor's course they're in, which isn't guaranteed if each instructor builds independently from scratch.
+Instructors, often subject-matter experts without prior experience building courses in a learning management system, need a starting point that shows them how to structure content using Canvas Modules. At the same time, students need consistent access to support resources (help documentation, links to student services) regardless of which instructor's course they're in, which isn't guaranteed if each instructor builds independently from scratch. The goal of the Canvas Course Template is to resolve both of these issues.
 
 {% include float.html clear=true %}
 
@@ -21,12 +21,12 @@ Instructors, often subject-matter experts without prior experience building cour
 {% endcapture %}
 {% include float.html content=content flip=true %}
 
-I inherited an existing course template and significantly revised it, focusing on four areas:
+That Canvas Course Template receives ongoing, meaningful updates that regularly pushes the quality of our online course forward. Here are some of the more recent updates I've made:
 
 - **Added more student-facing resources** — links to student services and how-to guides, built directly into the template so every course launched from it includes them by default
-- **Improved accessibility** of the template's materials
-- **Reformatted content to be more concise**, making it faster and easier for instructors to parse and use
-- **Overhauled the homepage** to be simpler for instructors to edit, while also building in space for instructor presence — a known factor in student engagement and retention in online courses
+- **Improved accessibility** of the template's materials to comply with WCAG 2.1 AA standards and new federal guidelines
+- **Reformatted content modules to be more concise**, making it faster and easier for instructors to parse and use
+- **Overhauled the homepage** to be simpler for instructors to edit, while also building in space for instructor presence, which is a known a known factor in student engagement and retention
 
 {% include float.html clear=true %}
 
