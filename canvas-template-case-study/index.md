@@ -6,7 +6,7 @@ title: Canvas Course Template
 ## The Problem
 
 {% capture content %}
-{% include figure.html image="images/template0.png" caption="Caption here" width="300px" %}
+{% include figure.html image="images/template0.png" caption="The course card for the template in Canvas Commons" width="300px" %}
 {% endcapture %}
 {% include float.html content=content %}
 
@@ -17,7 +17,7 @@ Instructors, often subject-matter experts without prior experience building cour
 ## My Approach
 
 {% capture content %}
-{% include figure.html image="images/template1.png" caption="Caption here" width="300px" %}
+{% include figure.html image="images/template1.png" caption="Small section of homepage, with highlighted text directions for instructors to edit" width="300px" %}
 {% endcapture %}
 {% include float.html content=content flip=true %}
 
@@ -33,7 +33,7 @@ That Canvas Course Template receives ongoing, meaningful updates that regularly 
 ## The Result
 
 {% capture content %}
-{% include figure.html image="images/template2.png" caption="Caption here" width="300px" %}
+{% include figure.html image="images/template2.png" caption="Portion of the 'Getting Started' module in the template" width="300px" %}
 {% endcapture %}
 {% include float.html content=content %}
 
