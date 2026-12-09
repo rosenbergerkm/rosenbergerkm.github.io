@@ -6,18 +6,18 @@ title: Canvas Course Template
 ## The Problem
 
 {% capture content %}
-{% include figure.html image="images/template-problem.png" caption="Caption here" width="300px" %}
+{% include figure.html image="images/template0.png" caption="Caption here" width="300px" %}
 {% endcapture %}
 {% include float.html content=content %}
 
-Instructors — often subject-matter experts without prior experience building courses in a learning management system — need a starting point that shows them how to structure content using Canvas Modules. At the same time, students need consistent access to support resources (help documentation, links to student services) regardless of which instructor's course they're in, which isn't guaranteed if each instructor builds independently from scratch.
+Instructors, often subject-matter experts without prior experience building courses in a learning management system, need a starting point that shows them how to structure content using Canvas Modules. At the same time, students need consistent access to support resources (help documentation, links to student services) regardless of which instructor's course they're in, which isn't guaranteed if each instructor builds independently from scratch.
 
 {% include float.html clear=true %}
 
 ## My Approach
 
 {% capture content %}
-{% include figure.html image="images/template-approach.png" caption="Caption here" width="300px" %}
+{% include figure.html image="images/template1.png" caption="Caption here" width="300px" %}
 {% endcapture %}
 {% include float.html content=content flip=true %}
 
@@ -33,8 +33,8 @@ I inherited an existing course template and significantly revised it, focusing o
 ## The Result
 
 {% capture content %}
-{% include figure.html image="images/template-result.png" caption="Caption here" width="300px" %}
+{% include figure.html image="images/template2.png" caption="Caption here" width="300px" %}
 {% endcapture %}
 {% include float.html content=content %}
 
-The revised template is now widely used by
+The revised template is now used by over 90% of faculty at our small community college by both new and experienced instructors. Campus resources face students more visibly and provides support documentary support as they go through their online course. Overall faculty understanding of our Learning Management System has increased since more widespread adoption of our template has taken place, which in turn has freed some time spent providing troubleshooting support for basic Canvas functionality in the long-term.
