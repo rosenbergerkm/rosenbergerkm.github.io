@@ -2,7 +2,7 @@
 title: Content
 nav:
   order: 2
-  tooltip: All content related to rubric
+  tooltip: View my work
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Content and Projects
