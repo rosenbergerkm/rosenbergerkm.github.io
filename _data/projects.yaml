@@ -19,7 +19,16 @@
   tags:
     - Storyboards and Course Outlines
 
-
+    - title: Online Student Workshop
+  group: featured
+  subtitle: Case Study
+  image: images/TPACKMLC.png
+  link: https://rosenbergerkm.github.io/online-student-workshop-case-study/
+  description: A student LMS orientation workshop, storyboarded in Miro and built in Canvas, Articulate Rise, and with AI-guided development
+  repo: rosenbergerkm.github.io
+  tags:
+    - Authoring Tool Samples
+    - Storyboards and Course Outlines
 
 - title: Online Student Workshop (Articulate Rise)
   subtitle: Articulate Rise
