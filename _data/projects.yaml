@@ -24,7 +24,7 @@
   subtitle: Case Study
   image: images/TPACKMLC.png
   link: https://rosenbergerkm.github.io/online-student-workshop-case-study/
-  description: A student LMS orientation workshop, storyboarded in Miro and built in Canvas, Articulate Rise, and with AI-guided development
+  description: An student workshop, storyboarded in Miro and built in Canvas, Articulate Rise, and with AI-guided development using a mix of Claude and Copilot
   repo: rosenbergerkm.github.io
   tags:
     - Authoring Tool Samples
